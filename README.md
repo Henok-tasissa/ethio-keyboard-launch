@@ -23,7 +23,3 @@ The button points to the latest GitHub Release asset `Ethio-Amharic-Keyboard.dmg
 gh release create vX.Y.Z "/path/Ethio-Amharic-Keyboard-X.Y.Z.dmg#Ethio-Amharic-Keyboard.dmg" --repo Henok-tasissa/ethio-keyboard-launch --title "vX.Y.Z" --notes "..."
 ```
 then update the version text on `mac.html`.
-
-## When the iPhone/iPad app goes live
-Replace the "Coming soon" badges and "Notify me" buttons (search for `NOTIFY`-style `mailto:` links and `Coming soon`) in `index.html`, `iphone.html`, `guide.html` and `faq.html` with the App Store link
-`https://apps.apple.com/app/id6821792798`.
