@@ -10,7 +10,7 @@ Plain static HTML/CSS (no build step). Live at **https://ethio-keyboard-launch.v
 | Mac (download, Tab feature, screenshots) | `mac.html` |
 | Install and use guide (Mac + iPhone/iPad) | `guide.html` |
 | FAQ | `faq.html` |
-| Windows test version (not linked, hidden from search) | `windows-test.html` |
+| Windows | `windows.html` |
 
 Images are in `img/`: `ios-*.jpg` come from the iOS repo's App Store screenshots; `mac-*.jpg` are rendered from the Mac app's own views
 (`OUT_DIR=… swift test --filter ScreenshotRenderTests` in the Mac repo), then converted with `sips -s format jpeg -s formatOptions 82 -Z 2000`.
@@ -25,5 +25,6 @@ gh release create vX.Y.Z "/path/Ethio-Amharic-Keyboard-X.Y.Z.dmg#Ethio-Amharic-K
 ```
 then update the version text on `mac.html`.
 
-## Windows test version
-Published as a pre-release. Always pass `--prerelease --latest=false`, or the Mac button breaks.
+## Windows download
+The buttons name the exact release (`windows-vX.Y.Z`, file `Ethio-Amharic-Keyboard-Setup.exe`): change the links in `index.html` and `windows.html` for a new version.
+Always publish it with `--latest=false`, or the Mac button breaks.
