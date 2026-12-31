@@ -28,3 +28,8 @@ then update the version text on `mac.html`.
 ## Windows download
 The buttons name the exact release (`windows-vX.Y.Z`, file `Ethio-Amharic-Keyboard-Setup.exe`): change the links in `index.html` and `windows.html` for a new version.
 Always publish it with `--latest=false`, or the Mac button breaks.
+
+## Typing box on the home page
+
+`typing.js` follows the Mac and Windows typing rules; `words.txt` (word, key, frequency) holds the common words it knows.
+`home.js` and `home.css` belong to the home page only. `img/share.png` is the picture shown when the link is shared.
