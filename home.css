@@ -85,3 +85,4 @@
   .device + .device { border-left: 0; border-top: 1px solid var(--line); }
 }
 @media (prefers-reduced-motion: reduce) { .caret { animation: none; } html { scroll-behavior: auto; } }
+.try-note { margin: 14px 0 0; padding-top: 14px; border-top: 1px solid var(--line); font-size: 15px; }
