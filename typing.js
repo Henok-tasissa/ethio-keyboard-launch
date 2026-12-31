@@ -112,7 +112,11 @@
   }
   const withA = (typed, key) => typed[0] === 'a' && key[0] === 'a' && key.length > 1;
 
+  // Names people write the English way, which the letters alone get wrong.
+  const NAMES = { ethiopia: 'ኢትዮጵያ', etiopia: 'ኢትዮጵያ', ethiopian: 'ኢትዮጵያን', ethio: 'ኢትዮ', eritrea: 'ኤርትራ', oromia: 'ኦሮሚያ', amhara: 'አማራ', amharic: 'አማርኛ', amharigna: 'አማርኛ', gondar: 'ጎንደር', axum: 'አክሱም', jimma: 'ጅማ', harar: 'ሐረር', somalia: 'ሶማሊያ', kenya: 'ኬንያ', egypt: 'ግብፅ', europe: 'አውሮፓ', england: 'እንግሊዝ', london: 'ለንደን', jesus: 'ኢየሱስ', christ: 'ክርስቶስ', mariam: 'ማርያም', facebook: 'ፌስቡክ', telegram: 'ቴሌግራም', google: 'ጉግል' };
+
   function correction(typed) {
+    if (Object.hasOwn(NAMES, typed)) return NAMES[typed];
     if (units(typed).length < 2) return '';
     const lit = literal(typed), known = freq.get(lit) || 0;
     if (known > 100) return '';
